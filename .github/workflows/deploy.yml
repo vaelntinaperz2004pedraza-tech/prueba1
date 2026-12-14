@@ -25,5 +25,5 @@ jobs:
 
     - name: Ejecutar pruebas con Pytest
       run: |
-        cd Chicha-Barber2
+        cd prueba1
         pytest usuarios/tests.py --ds=config.settings
